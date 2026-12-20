@@ -109,26 +109,13 @@ Claude Code alternative: same prompts, using the `playwright-test-planner`,
 `playwright-test-generator` and `playwright-test-healer` agents from
 `.claude/agents/`.
 
-## GitHub repository + CI (your login needed)
+## GitHub repository + CI
 
-The GitHub Actions workflow is ready at `.github/workflows/playwright.yml`
-(installs dependencies and browsers, runs the suite, uploads the HTML report
-as an artifact). To publish and get a real CI run under your account
-(`abdullahawan-git`):
-
-```powershell
-git init
-git add .
-git commit -m "AST Final Lab Project: Playwright framework for ShopLab Pro"
-git branch -M main
-git remote add origin https://github.com/abdullahawan-git/shoplab-pro-playwright.git
-git push -u origin main
-```
-
-Create the empty `shoplab-pro-playwright` repository on github.com first
-(no README/gitignore), then push. The Actions tab will show the workflow run;
-screenshot it for your evidence. Until you push, CI is prepared but not yet
-executed — the report states this honestly.
+Published: https://github.com/abdullahawan-git/AST-playwright-final-lab (public, branch main).
+GitHub Actions workflow `.github/workflows/playwright.yml` runs on every push/PR to main:
+installs Node 20, dependencies and Chromium/Firefox/WebKit, runs the full 81-test suite and
+uploads the HTML report as an artifact. First run "Playwright Tests #1" (commit fe6ef8a)
+passed in 1m 52s — screenshot in `evidence/ci/github-actions-run-1-passed.png`.
 
 ## Project structure
 
