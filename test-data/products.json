@@ -1,0 +1,5 @@
+[
+  { "name": "Webcam HD", "category": "Electronics", "price": 6500, "stock": 20 },
+  { "name": "Sticky Notes", "category": "Stationery", "price": 350, "stock": 300 },
+  { "name": "Cable Organizer", "category": "Accessories", "price": 800, "stock": 90 }
+]

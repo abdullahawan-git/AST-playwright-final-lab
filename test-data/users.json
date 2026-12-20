@@ -1,0 +1,7 @@
+[
+  { "case": "valid customer", "email": "customer@shoplab.test", "password": "customer123", "shouldPass": true },
+  { "case": "valid admin", "email": "admin@shoplab.test", "password": "admin123", "shouldPass": true },
+  { "case": "wrong password", "email": "customer@shoplab.test", "password": "wrongpass", "shouldPass": false },
+  { "case": "unknown user", "email": "nobody@shoplab.test", "password": "customer123", "shouldPass": false },
+  { "case": "empty password", "email": "customer@shoplab.test", "password": " ", "shouldPass": false }
+]

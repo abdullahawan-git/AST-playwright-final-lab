@@ -1,0 +1,90 @@
+- banner:
+  - text: ShopLab Pro
+  - navigation "Main":
+    - link "Dashboard":
+      - /url: /dashboard
+    - link "Products":
+      - /url: /products
+    - link "Cart0":
+      - /url: /cart
+    - link "Orders":
+      - /url: /orders
+    - link "Admin":
+      - /url: /admin
+  - text: customer@shoplab.test
+  - button "Logout"
+- main:
+  - heading "Products" [level=1]
+  - text: Search
+  - searchbox "Search"
+  - text: Category
+  - combobox "Category":
+    - option "All Categories" [selected]
+    - option "Electronics"
+    - option "Accessories"
+    - option "Stationery"
+  - text: Sort by
+  - combobox "Sort by":
+    - option "Default" [selected]
+    - 'option "Price: Low to High"'
+    - 'option "Price: High to Low"'
+    - option "Name A-Z"
+  - checkbox "In stock only"
+  - text: In stock only
+  - paragraph: 8 product(s) found
+  - heading "Wireless Mouse" [level=3]
+  - paragraph: Electronics | Rating 4.5
+  - paragraph: Rs. 2,500
+  - paragraph: "In stock: 40"
+  - link "View Details":
+    - /url: /product?id=1
+  - button "Add to Cart"
+  - heading "Mechanical Keyboard" [level=3]
+  - paragraph: Electronics | Rating 4.8
+  - paragraph: Rs. 8,500
+  - paragraph: "In stock: 25"
+  - link "View Details":
+    - /url: /product?id=2
+  - button "Add to Cart"
+  - heading "Laptop Stand" [level=3]
+  - paragraph: Accessories | Rating 4.3
+  - paragraph: Rs. 3,200
+  - paragraph: "In stock: 60"
+  - link "View Details":
+    - /url: /product?id=3
+  - button "Add to Cart"
+  - heading "USB-C Hub" [level=3]
+  - paragraph: Electronics | Rating 4.1
+  - paragraph: Rs. 4,500
+  - paragraph: Out of stock
+  - link "View Details":
+    - /url: /product?id=4
+  - button "Add to Cart" [disabled]
+  - heading "Notebook Pack" [level=3]
+  - paragraph: Stationery | Rating 4.6
+  - paragraph: Rs. 900
+  - paragraph: "In stock: 200"
+  - link "View Details":
+    - /url: /product?id=5
+  - button "Add to Cart"
+  - heading "Gel Pens (Box of 12)" [level=3]
+  - paragraph: Stationery | Rating 4.4
+  - paragraph: Rs. 600
+  - paragraph: "In stock: 150"
+  - link "View Details":
+    - /url: /product?id=6
+  - button "Add to Cart"
+  - heading "Desk Lamp" [level=3]
+  - paragraph: Accessories | Rating 4.2
+  - paragraph: Rs. 3,800
+  - paragraph: "In stock: 35"
+  - link "View Details":
+    - /url: /product?id=7
+  - button "Add to Cart"
+  - heading "Noise-Cancel Headphones" [level=3]
+  - paragraph: Electronics | Rating 4.9
+  - paragraph: Rs. 15,000
+  - paragraph: "In stock: 15"
+  - link "View Details":
+    - /url: /product?id=8
+  - button "Add to Cart"

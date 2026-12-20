@@ -1,0 +1,10 @@
+--- evidence/healer/healer-demo-BEFORE-broken.spec.js	2026-12-20 19:09:08.812722862 +0000
++++ evidence/healer/healer-demo-AFTER-healed.spec.js	2026-12-20 19:09:27.696376744 +0000
+@@ -7,6 +7,6 @@
+ 
+ test('healer demo: search narrows results', async ({ page }) => {
+   await page.goto('/products');
+-  await page.getByRole('searchbox', { name: 'Find products' }).fill('keyboard');
++  await page.getByRole('searchbox', { name: 'Search' }).fill('keyboard');
+   await expect(page.getByTestId('product-card')).toHaveCount(1);
+ });

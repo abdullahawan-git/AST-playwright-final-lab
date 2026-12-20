@@ -1,0 +1,22 @@
+{
+  "name": "shoplab-pro-playwright-final-lab",
+  "version": "1.0.0",
+  "description": "AST Final Lab Project: Playwright automated testing framework for ShopLab Pro",
+  "private": true,
+  "scripts": {
+    "start": "node app/server.js",
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:api": "playwright test --grep @api",
+    "test:report": "playwright show-report",
+    "codegen": "playwright codegen http://localhost:4173/login",
+    "mcp": "node scripts/mcp-session.js",
+    "evidence": "node scripts/capture-evidence.js"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@playwright/mcp": "^0.0.88",
+    "@playwright/test": "^1.66.0"
+  }
+}
